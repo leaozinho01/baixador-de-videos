@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Video Downloader</string>
+    <string name="boas_vindas_texto">\nPaste a video link, I find the file, show the qualities and download it with progress to the Downloads/Baixador de Vídeos folder on your phone, even in the background.\n\nThen you can watch, share or send it to Muse.\n\nHonestly: a video that requires login or has DRM protection may not download.</string>
+    <string name="comecar">Start</string>
+    <string name="subtitulo">Paste a video link or a page with several videos, choose the quality and download.</string>
+    <string name="hint_link">Paste the video or page link here</string>
+    <string name="colar_link">Paste copied link</string>
+    <string name="limpar">Clear</string>
+    <string name="buscar_video">Search video</string>
+    <string name="pronto">Ready.</string>
+    <string name="pronto_cola">Ready. Paste a link to start.</string>
+    <string name="cancelar_download">Cancel download</string>
+    <string name="cancelando">Cancelling...</string>
+    <string name="aplicativo_versao">App · version %1$s</string>
+    <string name="procurar_atualizacoes">Check for updates</string>
+    <string name="o_que_mudou">What changed in this version</string>
+    <string name="enviar_feedback">Send feedback to the developer</string>
+    <string name="limites">Honest limits: a video with login or DRM protection may not download. Very large files take time and use phone storage. Videos are saved in Downloads/Baixador de Vídeos.</string>
+    <string name="aba_inicio">Home</string>
+    <string name="aba_historico">History</string>
+    <string name="historico_desc">Downloaded videos not yet sent to Muse. Muse receives up to 10 at a time: each sent batch leaves the history, until it reaches zero. Leaving the history does not delete the file from the Downloads folder.</string>
+    <string name="historico_vazio">Empty history. Videos you download appear here.</string>
+    <string name="historico_total">%1$d video(s) in history</string>
+    <string name="historico_enviar_lote">Send %1$d to Muse</string>
+    <string name="historico_lotes_aviso">The first 10 selected go now; the other %1$d stay in history for the next batch.</string>
+    <string name="historico_enviados_restam">%1$d video(s) sent to Muse and out of history. %2$d remain in history.</string>
+    <string name="historico_enviados_zero">%1$d video(s) sent to Muse. History cleared to zero.</string>
+    <string name="historico_limpar">Clear history</string>
+    <string name="historico_limpar_confirma">Clear the history list? Downloaded files stay in the Downloads folder, nothing is deleted from the device.</string>
+    <string name="configuracoes">Settings</string>
+    <string name="idioma">Language</string>
+    <string name="idioma_sistema">Follow the system</string>
+    <string name="tema">Dark mode</string>
+    <string name="tema_automatico">Automatic (system)</string>
+    <string name="tema_claro">Light</string>
+    <string name="tema_escuro">Dark</string>
+    <string name="cores_dinamicas">Dynamic colors</string>
+    <string name="cores_dinamicas_desc">Only changes the accent color and the pretty effect (Android 12 or newer). It does not decide light or dark; off keeps the app green.</string>
+    <string name="ligado">On</string>
+    <string name="desligado">Off</string>
+    <string name="tiktok_lucas">Lucas\'s TikTok</string>
+    <string name="instagram_lucas">Lucas\'s Instagram</string>
+    <string name="nao_consegui_abrir">Could not open: %1$s</string>
+    <string name="link_colado">Link pasted. Searching...</string>
+    <string name="nao_achei_copiado">Could not read what you copied. Press and hold the field and tap Paste.</string>
+    <string name="link_recebido">Link received. Tap Search video.</string>
+    <string name="espera_busca">Wait for the current search or download to finish.</string>
+    <string name="cola_link_valido">Paste a valid link first.</string>
+    <string name="procurando_video">Searching for the video...</string>
+    <string name="nao_achei_arquivo">I found no video file on that page. It may require login, have DRM protection or the site blocked it. Try opening the link in the browser and sharing it with me again.</string>
+    <string name="achei_opcoes">Found %1$d option(s). Tap the quality you want to download:</string>
+    <string name="nao_consegui_abrir_link">Could not open that link: %1$s</string>
+    <string name="site_respondeu">the site replied %1$d</string>
+    <string name="transmissao_hls">stream (HLS)</string>
+    <string name="baixar_opcao">Download %1$s%2$s</string>
+    <string name="tamanho_desconhecido"> · unknown size</string>
+    <string name="espera_download">Wait for the current download to finish.</string>
+    <string name="confirmar_titulo">Download and save this video?</string>
+    <string name="confirmar_mensagem">%1$s\nQuality: %2$s%3$s\n\nThe video will download in the background and be saved in the Downloads/Baixador de Vídeos folder on your device. The progress bar appears in notifications, where you can also cancel.\n\nDo you authorize downloading and saving it?</string>
+    <string name="baixar_e_salvar">Download and save</string>
+    <string name="cancelar">Cancel</string>
+    <string name="autorizacao_notificacoes">To show the progress bar in notifications, the device will ask for your permission. If you deny it, the download continues in the background, but without the bar in notifications. Continue anyway?</string>
+    <string name="continuar">Continue</string>
+    <string name="baixando">Downloading...</string>
+    <string name="baixando_video">Downloading video</string>
+    <string name="baixando_progresso">Downloading... %1$d%% · %2$s of %3$s · %4$s</string>
+    <string name="baixando_sem_total">Downloading... %1$s · %2$s</string>
+    <string name="baixando_parte">Downloading... %1$d%% · part %2$d of %3$d · %4$s</string>
+    <string name="download_pronto">Download ready</string>
+    <string name="download_nao_terminou">Download did not finish</string>
+    <string name="pronto_baixou">Done, downloaded! %1$s · %2$s · saved in Downloads/Baixador de Vídeos.</string>
+    <string name="download_cancelado">Download cancelled. Nothing was saved.</string>
+    <string name="nao_consegui_baixar">Could not download: %1$s. It may require login or have DRM protection.</string>
+    <string name="cancelado_por_ti">cancelled by you</string>
+    <string name="cancelado">cancelled</string>
+    <string name="nao_criar_arquivo">the phone did not allow creating the file in Downloads/Baixador de Vídeos</string>
+    <string name="nao_abrir_destino">could not open the destination file</string>
+    <string name="arquivo_vazio">the site sent an empty file</string>
+    <string name="arquivo_invalido">the site did not send a real video (a page or playlist came instead of the file)</string>
+    <string name="arquivo_truncado">the download was cut short and the file is incomplete</string>
+    <string name="sem_transmissao">could not find the stream in the list</string>
+    <string name="transmissao_vazia">the stream came empty</string>
+    <string name="parte_respondeu">one part of the video replied %1$d</string>
+    <string name="transmissao_vazia_arquivo">the stream sent an empty file</string>
+    <string name="video_guardado">Video saved in Downloads/Baixador de Vídeos</string>
+    <string name="assistir_agora">Watch now</string>
+    <string name="enviar_muse">Send to Muse</string>
+    <string name="enviar_muse_nao_instalado">Send to Muse (not installed)</string>
+    <string name="enviar_muse_indisponivel">Send to Muse (unavailable)</string>
+    <string name="videos_guardados">%1$d videos saved in Downloads/Baixador de Vídeos</string>
+    <string name="marcar_para_enviar">Tick the videos you want to send. The Muse button sends every ticked video at once.</string>
+    <string name="enviar_muse_muitos">Send %1$d videos to Muse</string>
+    <string name="enviar_muse_nenhum">Send to Muse (tick a video)</string>
+    <string name="enviar_muse_texto">%1$d videos from Baixador de Vídeos</string>
+    <string name="limite_envio_muse">Could not send the %1$d videos at once: Android or Muse may limit how many videos or how much size one send can carry. Untick some videos and try again.</string>
+    <string name="compartilhar_muitos">Share %1$d videos</string>
+    <string name="baixar_muse">Download Muse</string>
+    <string name="baixar_muse_loja">Download Muse on %1$s</string>
+    <string name="sem_muse">You do not have the Muse app on this device. Download it to send the videos straight to it:</string>
+    <string name="muse_nao_aceitou">Muse is installed, but did not accept these videos from here. Use the Share file button.</string>
+    <string name="nao_abrir_muse">Could not open Muse. Use the Share file button.</string>
+    <string name="nao_abrir_loja">Could not open %1$s on this device.</string>
+    <string name="compartilhar_arquivo">Share file</string>
+    <string name="compartilhar_video">Share video</string>
+    <string name="nenhum_tocador">No video player found.</string>
+    <string name="nao_compartilhar">Could not open sharing.</string>
+    <string name="novidades_titulo">What\'s new in version %1$s</string>
+    <string name="entendi">Got it</string>
+    <string name="novidades_texto">NEW
+• Bottom submenu in transparent glass like Dinâmico: house (Home), history (clock with arrow) and gear (Settings). Everything settings-related moved to the gear tab, together with updates, what is new and feedback.
+• History tab: downloaded videos stay in the list. Since Muse receives up to 10 at a time, sending goes in batches of 10 and sent videos leave the history, batch by batch, until it reaches zero. Leaving the history does not delete the file from the Downloads folder.
+• Buttons with glass effect and transparent background, like the Dinâmico browser, in all themes.
+
+WHAT DID NOT CHANGE
+• Downloading all videos on a page (including page 2 and XVideos listings), sending selected videos to Muse, corrupted-video fixes, quality for all, languages, themes, dynamic colors, responsibility notice and in-app updates remain the same.
+
+NOT YET FIXED / LIMITS
+• Paid, private, truly login-walled or DRM-protected videos may fail; in the queue they fail and the rest continue.
+• On YouTube, quality with sound together usually goes up to 720p.
+• History starts counting from downloads made in this version.</string>
+    <string name="procurando_atualizacoes">Checking for updates...</string>
+    <string name="sem_servidor_atualizacoes">There is no published update server for this app yet. The installed version, %1$s, is the newest you have. When the project is published on GitHub, this button will find new versions.</string>
+    <string name="nao_verificar_codigo">Could not check now (GitHub replied %1$d). The installed version is %2$s. Try again with internet.</string>
+    <string name="versao_nova">There is a new version: %1$s (yours is %2$s). Tap Download and install and the app itself downloads and installs it on its own, without opening a browser. Nothing is installed without your confirmation.</string>
+    <string name="versao_recente">You are on the newest version: %1$s.</string>
+    <string name="nao_verificar">Could not check now: %1$s. The installed version is %2$s.</string>
+    <string name="atualizacoes">Updates</string>
+    <string name="fechar">Close</string>
+    <string name="abrir_github">Open on GitHub</string>
+    <string name="info_aparelho">App: Video Downloader %1$s (%2$d)\n</string>
+    <string name="info_modelo">Device: %1$s %2$s (%3$s)\n</string>
+    <string name="info_sistema">System: Android %1$s (API %2$d)\n</string>
+    <string name="info_idioma">Language: %1$s\n</string>
+    <string name="info_tela">Screen: %1$dx%2$d, density %3$d dpi\n</string>
+    <string name="info_ram">Total RAM: %1$s\n</string>
+    <string name="info_espaco">Free space: %1$s of %2$s\n</string>
+    <string name="feedback_explicacao">Tell what happened. Tapping Send to GitHub opens the project feedback page already filled with your message and this device information, so the developer can fix the error:\n\n%1$s\nNo name, account, location or personal data is included. Nothing is sent without your confirmation on the page that opens (you need to be logged in to GitHub; if the project is not published yet, use Copy feedback and send the message however you like).</string>
+    <string name="feedback_hint">Write the feedback or the error here</string>
+    <string name="copiar_feedback">Copy feedback</string>
+    <string name="feedback_copiado">Feedback copied.</string>
+    <string name="enviar_github">Send to GitHub</string>
+    <string name="feedback_titulo">Video Downloader feedback %1$s</string>
+    <string name="nao_preparar_feedback">Could not prepare the feedback.</string>
+    <string name="sem_mensagem">(no written message)</string>
+    <string name="feedback_rodape">\n\n--- Device information (sent with consent) ---\n%1$s</string>
+    <string name="baixar_e_instalar">Download and install</string>
+    <string name="agora_nao">Not now</string>
+    <string name="versao_nova_sem_apk">There is a new version: %1$s (yours is %2$s), but it does not have the app file attached yet to install from here. Try again later.</string>
+    <string name="autorizacao_instalar">For the app to install the update on its own, Android needs your permission to install apps from this source. Tap Open permission, allow it for Baixador de Vídeos and come back: it continues on its own, without opening a browser.</string>
+    <string name="abrir_autorizacao">Open permission</string>
+    <string name="autorizacao_instalar_negada">Without that permission I cannot install the update from here. Whenever you want, tap Check for updates again.</string>
+    <string name="baixando_atualizacao">Downloading update %1$s inside the app...</string>
+    <string name="baixando_atualizacao_progresso">Downloading update %1$s... %2$d%% · %3$s of %4$s</string>
+    <string name="instalando_atualizacao">Update %1$s downloaded. Opening the Android installer...</string>
+    <string name="atualizacao_invalida">the downloaded file is not a newer version of this app</string>
+    <string name="nao_baixar_atualizacao">Could not download or install the update: %1$s. Try again with internet.</string>
+    <string name="achei_videos_pagina">I found %1$d video(s) on this page. Choose the quality and tap Download all:</string>
+    <string name="videos_desta_pagina">%1$d video(s) on this page</string>
+    <string name="pagina_so_esta">I only download the videos from this page you pasted. For another page, paste its link.</string>
+    <string name="pagina_truncada">This page has many videos: I show the first 100 from this page. For the rest, paste the next page link.</string>
+    <string name="qualidade_lote">Quality for all:</string>
+    <string name="qualidade_melhor">Best available</string>
+    <string name="qualidade_720">Up to 720p</string>
+    <string name="qualidade_480">Up to 480p</string>
+    <string name="qualidade_menor">Smallest (saves space)</string>
+    <string name="selecionar_todos">Select all</string>
+    <string name="selecionar_nenhum">Select none</string>
+    <string name="baixar_todos">Download all (%1$d)</string>
+    <string name="baixar_este">Download this one</string>
+    <string name="confirmar_lote_titulo">Download %1$d video(s)?</string>
+    <string name="confirmar_lote_mensagem">I will download %1$d video(s) from this page, one by one, at quality: %2$s.
+
+They are saved in Downloads/Baixador de Vídeos, in the background, with progress in notifications and a cancel button. If one needs login or has DRM protection, it fails and I continue with the others; at the end I say how many downloaded.
+
+Do you allow downloading and saving?</string>
+    <string name="fila_preparando">Preparing video %1$d of %2$d: %3$s</string>
+    <string name="fila_posicao">Video %1$d of %2$d: %3$s</string>
+    <string name="fila_pronta">Done! I downloaded %1$d of %2$d video(s) to Downloads/Baixador de Vídeos. %3$d failed (login, DRM or the site blocked).</string>
+    <string name="fila_nenhum">I could not download any of the %1$d video(s). They may need login, have DRM protection or the site blocked.</string>
+    <string name="fila_cancelada">Download cancelled. %1$d of %2$d video(s) already downloaded stayed saved.</string>
+    <string name="sem_arquivo_item">I did not find this video file</string>
+    <string name="aviso_titulo">Important notice</string>
+    <string name="aviso_texto">Baixador de Vídeos is only a tool to download files from links you paste yourself.\n\n• We are not responsible for how you use the app, nor for the sites, pages or videos you download.\n• Copyright in each video belongs to its owners. Download only content you are allowed to download and keep, and respect each site rules.\n• We are not responsible for damage, loss of files or data, account blocks, charges or any other loss that may happen from using the app or the downloaded files.\n• Videos that need login, are private or DRM-protected may not download.\n\nBy tapping Accept and continue, you confirm you read and agree with this notice and that responsibility for use is yours.</string>
+    <string name="aceitar_continuar">Accept and continue</string>
+    <string name="aviso_configuracoes">Responsibility notice</string>
+    <string name="fechar_aviso">Close</string>
+    <string name="canal_downloads">Downloads</string>
+</resources>

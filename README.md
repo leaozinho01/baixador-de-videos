@@ -1,47 +1,65 @@
 # Baixador de Vídeos
 
-Aplicativo Android em português brasileiro: cola o link, busca, escolhe a qualidade e baixa.
+Aplicativo Android livre e de código aberto para baixar vídeos a partir de um
+link. Cole o link de um vídeo ou de uma página com vários vídeos, veja a
+prévia e o nome, escolha a qualidade e baixe para
+`Downloads/Baixador de Vídeos`.
 
-Feito para o Lucas dos Santos Soares ([@lucasdssoaresrs no TikTok](https://www.tiktok.com/@lucasdssoaresrs) e [no Instagram](https://www.instagram.com/lucasdssoaresrs)).
+- **Versão atual:** 1.5.0 (versionCode 11)
+- **Pacote:** `br.lucas.baixador`
+- **Android:** 10 ou mais novo (minSdk 29, targetSdk 34)
+- **Licença:** GPL-3.0-or-later (veja [LICENSE](LICENSE))
+- **Sem anúncios, sem rastreio, sem dependências proprietárias** — só Java e
+  as APIs do Android.
 
-## O que ele faz
+## Recursos
 
-- Tela de boas-vindas em português e permissão de notificações ao abrir.
-- Colar link copiado, limpar e receber link compartilhado de outro aplicativo.
-- Buscar o arquivo do vídeo na página (como celular e como computador).
-- Mostrar prévia com miniatura e nome do vídeo antes de baixar.
-- Listar as qualidades encontradas, sem duplicadas, com tamanho quando o site mostra.
-- Baixar MP4/WebM direto e transmissão HLS, com progresso, velocidade e cancelar.
-- Salvar em **Downloads** já com o nome do vídeo (e a qualidade quando conhecida).
-- Assistir, compartilhar o arquivo e enviar para o Muse: se o aplicativo Muse estiver instalado, o vídeo vai direto para ele; se não estiver, aparece o convite para baixar o Muse na loja do aparelho.
-- Ícones do TikTok e do Instagram em destaque, abrindo direto os perfis do Lucas.
-- Botão **Procurar atualizações**, que confere a versão mais recente publicada neste repositório.
-- Mensagem detalhada do que mudou ao atualizar.
-- Botão de **feedback ao desenvolvedor**, com consentimento claro sobre as informações do aparelho enviadas (versão do aplicativo, fabricante/modelo, Android, idioma, tela, memória e espaço livre — sem nome, conta, localização nem dado pessoal).
-- Instância única: compartilhar um link com o aplicativo já aberto reaproveita a mesma tela.
+- Baixar um vídeo ou **todos os vídeos da página** colada (listagem/canal),
+  com prévia, nome e marcação individual, em fila em segundo plano com
+  notificação de progresso e cancelar.
+- Arquivos diretos (MP4/WebM) e transmissões HLS (`.m3u8`), com validação do
+  conteúdo antes de guardar — nada de playlist salva como se fosse vídeo.
+- Qualidade à escolha: melhor disponível, até 720p, até 480p ou menor.
+- **Histórico de baixados** com envio/compartilhamento em lotes de até 10;
+  os enviados saem do histórico até zerar (o arquivo continua em Downloads).
+- Submenu inferior de vidro transparente: Início, Histórico e Configurações.
+- Português, English e Español (ou seguir o sistema); temas claro/escuro e
+  cores dinâmicas do aparelho.
+- Aviso de responsabilidade na instalação e nas Configurações.
 
 ## Limites honestos
 
-- Vídeo com login ou proteção DRM pode não baixar.
-- Site que esconde o arquivo atrás de JavaScript pesado pode não entregar opção de download nem miniatura.
-- Nada é publicado ou enviado sem confirmação da pessoa que usa.
-
-## Versão
-
-1.2.0 (versionCode 3), pacote `br.lucas.baixador`, Android 10 (API 29) ou mais novo, targetSdk 34.
-
-Baixe o APK na página de [releases](https://github.com/leaozinho01/baixador-de-videos/releases).
+Vídeos que exigem login, têm proteção DRM ou ficam escondidos atrás de
+JavaScript pesado podem não baixar. Baixe somente conteúdo que você tem
+autorização para baixar e respeite as regras de cada site — os direitos
+autorais pertencem aos donos do conteúdo.
 
 ## Compilar
 
-Requer JDK 17 e Android SDK (build-tools e plataforma android-34). Ajuste os caminhos em `compilar.sh` e rode:
+Requer JDK 17 e o Android SDK (build-tools e platform `android-34`).
+Não usa Gradle: o script chama `aapt2`, `javac` e `d8` direto.
 
-```bash
+```sh
+export ANDROID_SDK_ROOT=/caminho/do/android-sdk
 ./compilar.sh
 ```
 
-A assinatura usa a sua própria chave: defina `BAIXADOR_KEYSTORE`, `BAIXADOR_KS_PASS` e `BAIXADOR_KEY_PASS` no ambiente. Nenhuma chave faz parte deste repositório.
+Sem chave de assinatura, o resultado é `build/sem-assinatura.apk`.
+Para gerar o APK assinado com a sua chave:
 
-## Licença
+```sh
+export KEYSTORE=/caminho/da/sua-chave.keystore
+export KEYSTORE_PASS='sua-senha'
+./compilar.sh
+```
 
-GPL-3.0-or-later. Veja o arquivo [LICENSE](LICENSE).
+A chave de assinatura das versões oficiais **não** faz parte deste
+repositório (veja o `.gitignore`).
+
+## Estrutura
+
+- `app/src/main/java/br/lucas/baixador/` — código-fonte Java
+- `app/src/main/res/` — textos em português, inglês e espanhol e ícone
+- `fastlane/metadata/android/` — título, descrições, ícone, capturas de tela
+  e changelog (pt-BR e en-US), no formato usado pelo F-Droid
+- `compilar.sh` — compilação sem Gradle

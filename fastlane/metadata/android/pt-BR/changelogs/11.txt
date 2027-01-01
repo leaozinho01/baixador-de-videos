@@ -1,0 +1,1 @@
+Submenu inferior de vidro com Início, Histórico e Configurações; histórico de baixados com envio em lotes de até 10.

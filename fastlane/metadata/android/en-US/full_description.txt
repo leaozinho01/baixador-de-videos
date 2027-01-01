@@ -1,0 +1,5 @@
+Paste a video link or a page with several videos, see a preview and title, choose quality and download to Downloads/Baixador de Vídeos.
+
+Features: direct and HLS downloads, background queue with progress and cancel, download history with batch sharing, Portuguese/English/Spanish, light/dark themes and dynamic colors.
+
+Only download content you are authorized to download and respect each site's rules. Videos requiring login or DRM may not download.

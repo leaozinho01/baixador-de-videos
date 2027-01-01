@@ -1,0 +1,1 @@
+Glass bottom menu with Home, History and Settings; download history with batch sending of up to 10.

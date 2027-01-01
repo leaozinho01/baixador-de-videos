@@ -1,11 +1,211 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Baixador de Vídeos</string>
+    <string name="boas_vindas_texto">\nCola o link de um vídeo, eu procuro o arquivo, mostro as qualidades e baixo com progresso para a pasta Downloads/Baixador de Vídeos do teu celular, mesmo em segundo plano.\n\nDepois podes assistir, compartilhar ou enviar para o Muse.\n\nSendo honesta: vídeo que pede login ou tem proteção DRM pode não baixar.</string>
+    <string name="comecar">Começar</string>
+    <string name="subtitulo">Cola o link de um vídeo ou de uma página com vários vídeos, escolhe a qualidade e baixa.</string>
+    <string name="hint_link">Cola aqui o link do vídeo ou da página</string>
+    <string name="colar_link">Colar link copiado</string>
+    <string name="limpar">Limpar</string>
+    <string name="buscar_video">Buscar vídeo</string>
+    <string name="pronto">Pronto.</string>
+    <string name="pronto_cola">Pronto. Cola um link para começar.</string>
+    <string name="cancelar_download">Cancelar download</string>
+    <string name="cancelando">Cancelando...</string>
+    <string name="aplicativo_versao">Aplicativo · versão %1$s</string>
+    <string name="procurar_atualizacoes">Procurar atualizações</string>
+    <string name="o_que_mudou">O que mudou nesta versão</string>
+    <string name="enviar_feedback">Enviar feedback ao desenvolvedor</string>
+    <string name="limites">Limites honestos: vídeo com login ou proteção DRM pode não baixar. Arquivo muito grande demora e usa espaço do celular. Os vídeos ficam em Downloads/Baixador de Vídeos.</string>
+    <string name="aba_inicio">Início</string>
+    <string name="aba_historico">Histórico</string>
+    <string name="historico_desc">Vídeos baixados que ainda não foram enviados ao Muse. O Muse recebe até 10 por vez: cada lote enviado sai do histórico, até zerar. Sair do histórico não apaga o arquivo da pasta Downloads.</string>
+    <string name="historico_vazio">Histórico vazio. Os vídeos que baixares aparecem aqui.</string>
+    <string name="historico_total">%1$d vídeo(s) no histórico</string>
+    <string name="historico_enviar_lote">Enviar %1$d para o Muse</string>
+    <string name="historico_lotes_aviso">Vão os primeiros 10 marcados agora; os outros %1$d ficam no histórico para o próximo lote.</string>
+    <string name="historico_enviados_restam">%1$d vídeo(s) enviados ao Muse e fora do histórico. Restam %2$d no histórico.</string>
+    <string name="historico_enviados_zero">%1$d vídeo(s) enviados ao Muse. Histórico zerado.</string>
+    <string name="historico_limpar">Limpar histórico</string>
+    <string name="historico_limpar_confirma">Limpar a lista do histórico? Os arquivos baixados continuam na pasta Downloads, nada é apagado do aparelho.</string>
+    <string name="configuracoes">Configurações</string>
+    <string name="idioma">Idioma</string>
+    <string name="idioma_sistema">Seguir o sistema</string>
+    <string name="tema">Modo escuro</string>
+    <string name="tema_automatico">Automático (sistema)</string>
+    <string name="tema_claro">Claro</string>
+    <string name="tema_escuro">Escuro</string>
+    <string name="cores_dinamicas">Cores dinâmicas</string>
+    <string name="cores_dinamicas_desc">Só muda a cor de destaque e o efeito bonito (Android 12 ou mais novo). Não decide claro nem escuro; desligado, fica o verde do aplicativo.</string>
+    <string name="ligado">Ligado</string>
+    <string name="desligado">Desligado</string>
+    <string name="tiktok_lucas">TikTok do Lucas</string>
+    <string name="instagram_lucas">Instagram do Lucas</string>
+    <string name="nao_consegui_abrir">Não consegui abrir: %1$s</string>
+    <string name="link_colado">Link colado. Buscando...</string>
+    <string name="nao_achei_copiado">Não consegui ler o que copiaste. Segura o dedo no campo e toca em Colar.</string>
+    <string name="link_recebido">Link recebido. Toca em Buscar vídeo.</string>
+    <string name="espera_busca">Espera a busca ou o download atual terminar.</string>
+    <string name="cola_link_valido">Cola um link válido primeiro.</string>
+    <string name="procurando_video">Procurando o vídeo...</string>
+    <string name="nao_achei_arquivo">Não achei arquivo de vídeo nessa página. Pode pedir login, ter proteção DRM ou o site bloqueou. Tenta abrir o link no navegador e compartilhar de novo comigo.</string>
+    <string name="achei_opcoes">Achei %1$d opção(ões). Toca na qualidade que queres baixar:</string>
+    <string name="nao_consegui_abrir_link">Não consegui abrir esse link: %1$s</string>
+    <string name="site_respondeu">o site respondeu %1$d</string>
+    <string name="transmissao_hls">transmissão (HLS)</string>
+    <string name="baixar_opcao">Baixar %1$s%2$s</string>
+    <string name="tamanho_desconhecido"> · tamanho desconhecido</string>
+    <string name="espera_download">Espera o download atual terminar.</string>
+    <string name="confirmar_titulo">Baixar e salvar este vídeo?</string>
+    <string name="confirmar_mensagem">%1$s\nQualidade: %2$s%3$s\n\nO vídeo vai ser baixado em segundo plano e salvo na pasta Downloads/Baixador de Vídeos do teu aparelho. A barra de progresso aparece nas notificações, onde também podes cancelar.\n\nAutorizas baixar e salvar?</string>
+    <string name="baixar_e_salvar">Baixar e salvar</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="autorizacao_notificacoes">Para mostrar a barra de progresso nas notificações, o aparelho vai pedir a tua autorização. Se negares, o download continua em segundo plano, mas sem a barra nas notificações. Queres continuar mesmo assim?</string>
+    <string name="continuar">Continuar</string>
+    <string name="baixando">Baixando...</string>
+    <string name="baixando_video">Baixando vídeo</string>
+    <string name="baixando_progresso">Baixando... %1$d%% · %2$s de %3$s · %4$s</string>
+    <string name="baixando_sem_total">Baixando... %1$s · %2$s</string>
+    <string name="baixando_parte">Baixando... %1$d%% · parte %2$d de %3$d · %4$s</string>
+    <string name="download_pronto">Download pronto</string>
+    <string name="download_nao_terminou">Download não terminou</string>
+    <string name="pronto_baixou">Pronto, baixou! %1$s · %2$s · guardado em Downloads/Baixador de Vídeos.</string>
+    <string name="download_cancelado">Download cancelado. Nada ficou guardado.</string>
+    <string name="nao_consegui_baixar">Não consegui baixar: %1$s. Pode pedir login ou ter proteção DRM.</string>
+    <string name="cancelado_por_ti">cancelado por ti</string>
+    <string name="cancelado">cancelado</string>
+    <string name="nao_criar_arquivo">o celular não deixou criar o arquivo em Downloads/Baixador de Vídeos</string>
+    <string name="nao_abrir_destino">não consegui abrir o arquivo de destino</string>
+    <string name="arquivo_vazio">o site mandou um arquivo vazio</string>
+    <string name="arquivo_invalido">o site não mandou um vídeo de verdade (veio página ou lista no lugar do arquivo)</string>
+    <string name="arquivo_truncado">o download cortou no meio e o arquivo ficou incompleto</string>
+    <string name="sem_transmissao">não achei a transmissão dentro da lista</string>
+    <string name="transmissao_vazia">a transmissão veio vazia</string>
+    <string name="parte_respondeu">uma parte do vídeo respondeu %1$d</string>
+    <string name="transmissao_vazia_arquivo">a transmissão mandou arquivo vazio</string>
+    <string name="video_guardado">Vídeo guardado em Downloads/Baixador de Vídeos</string>
+    <string name="assistir_agora">Assistir agora</string>
+    <string name="enviar_muse">Enviar para o Muse</string>
+    <string name="enviar_muse_nao_instalado">Enviar para o Muse (não instalado)</string>
+    <string name="enviar_muse_indisponivel">Enviar para o Muse (indisponível)</string>
+    <string name="videos_guardados">%1$d vídeos guardados em Downloads/Baixador de Vídeos</string>
+    <string name="marcar_para_enviar">Marca os vídeos que queres enviar. O botão do Muse manda todos os marcados de uma vez.</string>
+    <string name="enviar_muse_muitos">Enviar %1$d vídeos para o Muse</string>
+    <string name="enviar_muse_nenhum">Enviar para o Muse (marca um vídeo)</string>
+    <string name="enviar_muse_texto">%1$d vídeos do Baixador de Vídeos</string>
+    <string name="limite_envio_muse">Não consegui enviar os %1$d vídeos de uma vez: o Android ou o Muse pode ter limite de quantidade ou tamanho por envio. Desmarca alguns vídeos e tenta de novo.</string>
+    <string name="compartilhar_muitos">Compartilhar %1$d vídeos</string>
+    <string name="baixar_muse">Baixar o Muse</string>
+    <string name="baixar_muse_loja">Baixar o Muse na %1$s</string>
+    <string name="sem_muse">Não tens o aplicativo da Muse neste aparelho. Baixa para poderes enviar os vídeos direto para ele:</string>
+    <string name="muse_nao_aceitou">O Muse está instalado, mas não aceitou receber estes vídeos por aqui. Usa o botão Compartilhar arquivo.</string>
+    <string name="nao_abrir_muse">Não consegui abrir o Muse. Usa o botão Compartilhar arquivo.</string>
+    <string name="nao_abrir_loja">Não consegui abrir a %1$s neste aparelho.</string>
+    <string name="compartilhar_arquivo">Compartilhar arquivo</string>
+    <string name="compartilhar_video">Compartilhar vídeo</string>
+    <string name="nenhum_tocador">Nenhum tocador de vídeo encontrado.</string>
+    <string name="nao_compartilhar">Não consegui abrir o compartilhamento.</string>
+    <string name="novidades_titulo">Novidades da versão %1$s</string>
+    <string name="entendi">Entendi</string>
+    <string name="novidades_texto">NOVO
+• Submenu embaixo, de vidro transparente como o Dinâmico: casinha (Início), histórico (relógio com seta) e engrenagem (Configurações). Tudo o que é configuração foi para a aba da engrenagem, junto com atualizações, novidades e feedback.
+• Aba Histórico: os vídeos baixados ficam guardados na lista. Como o Muse recebe até 10 por vez, o envio vai em lotes de 10 e os enviados saem do histórico, lote a lote, até zerar. Sair do histórico não apaga o arquivo da pasta Downloads.
+• Botões com efeito de vidro e fundo transparente, como o navegador Dinâmico, nos três temas.
+
+O QUE NÃO MUDOU
+• Baixar todos os vídeos da página (incluindo página 2 e listagens do XVideos), enviar marcados ao Muse, correções dos vídeos corrompidos, qualidade para todos, idiomas, temas, cores dinâmicas, aviso de responsabilidade e atualização dentro do aplicativo continuam iguais.
+
+AINDA NÃO CORRIGIDO / LIMITES
+• Vídeo pago, privado, com login de verdade ou proteção DRM pode falhar; na fila, ele falha e eu continuo nos outros.
+• No YouTube, a qualidade com som junto costuma ir até 720p.
+• O histórico começa a contar dos downloads feitos nesta versão.</string>
+    <string name="procurando_atualizacoes">Procurando atualizações...</string>
+    <string name="sem_servidor_atualizacoes">Ainda não há servidor de atualizações publicado para este aplicativo. A versão instalada, %1$s, é a mais recente que tens. Quando o projeto for publicado no GitHub, este botão passa a encontrar as versões novas.</string>
+    <string name="nao_verificar_codigo">Não consegui verificar agora (o GitHub respondeu %1$d). A versão instalada é a %2$s. Tenta de novo com internet.</string>
+    <string name="versao_nova">Tem versão nova: %1$s (a tua é a %2$s). Toca em Baixar e instalar que o próprio aplicativo baixa e instala sozinho, sem abrir navegador. Nada é instalado sem tu confirmares.</string>
+    <string name="versao_recente">Estás na versão mais recente: %1$s.</string>
+    <string name="nao_verificar">Não consegui verificar agora: %1$s. A versão instalada é a %2$s.</string>
+    <string name="atualizacoes">Atualizações</string>
+    <string name="fechar">Fechar</string>
+    <string name="abrir_github">Abrir no GitHub</string>
+    <string name="info_aparelho">Aplicativo: Baixador de Vídeos %1$s (%2$d)\n</string>
+    <string name="info_modelo">Aparelho: %1$s %2$s (%3$s)\n</string>
+    <string name="info_sistema">Sistema: Android %1$s (API %2$d)\n</string>
+    <string name="info_idioma">Idioma: %1$s\n</string>
+    <string name="info_tela">Tela: %1$dx%2$d, densidade %3$d dpi\n</string>
+    <string name="info_ram">Memória RAM total: %1$s\n</string>
+    <string name="info_espaco">Espaço livre: %1$s de %2$s\n</string>
+    <string name="feedback_explicacao">Conta o que aconteceu. Ao tocar em Enviar para o GitHub, abre a página de feedback do projeto já preenchida com a tua mensagem e com estas informações do aparelho, para o desenvolvedor conseguir corrigir o erro:\n\n%1$s\nNão vai nome, conta, localização nem nenhum dado pessoal. Nada é enviado sem tu confirmares na página que abrir (é preciso estar logado no GitHub; se o projeto ainda não estiver publicado, usa Copiar feedback e manda a mensagem por onde quiseres).</string>
+    <string name="feedback_hint">Escreve aqui o feedback ou o erro que deu</string>
+    <string name="copiar_feedback">Copiar feedback</string>
+    <string name="feedback_copiado">Feedback copiado.</string>
+    <string name="enviar_github">Enviar para o GitHub</string>
+    <string name="feedback_titulo">Feedback Baixador de Vídeos %1$s</string>
+    <string name="nao_preparar_feedback">Não consegui preparar o feedback.</string>
+    <string name="sem_mensagem">(sem mensagem escrita)</string>
+    <string name="feedback_rodape">\n\n--- Informações do aparelho (enviadas com consentimento) ---\n%1$s</string>
+    <string name="baixar_e_instalar">Baixar e instalar</string>
+    <string name="agora_nao">Agora não</string>
+    <string name="versao_nova_sem_apk">Tem versão nova: %1$s (a tua é a %2$s), mas ela ainda não tem o arquivo do aplicativo anexado para instalar por aqui. Tenta de novo mais tarde.</string>
+    <string name="autorizacao_instalar">Para o aplicativo instalar a atualização sozinho, o Android pede a tua autorização para instalar aplicativos desta fonte. Toca em Abrir autorização, liga a permissão para o Baixador de Vídeos e volta: ele continua sozinho, sem abrir navegador.</string>
+    <string name="abrir_autorizacao">Abrir autorização</string>
+    <string name="autorizacao_instalar_negada">Sem essa autorização eu não consigo instalar a atualização por aqui. Quando quiseres, toca em Procurar atualizações de novo.</string>
+    <string name="baixando_atualizacao">Baixando a atualização %1$s aqui dentro do aplicativo...</string>
+    <string name="baixando_atualizacao_progresso">Baixando a atualização %1$s... %2$d%% · %3$s de %4$s</string>
+    <string name="instalando_atualizacao">Atualização %1$s baixada. Abrindo o instalador do Android...</string>
+    <string name="atualizacao_invalida">o arquivo baixado não é uma versão mais nova deste aplicativo</string>
+    <string name="nao_baixar_atualizacao">Não consegui baixar ou instalar a atualização: %1$s. Tenta de novo com internet.</string>
+    <string name="achei_videos_pagina">Achei %1$d vídeo(s) nesta página. Escolhe a qualidade e toca em Baixar todos:</string>
+    <string name="videos_desta_pagina">%1$d vídeo(s) nesta página</string>
+    <string name="pagina_so_esta">Baixo só os vídeos desta página que colaste. Para outra página, cola o link dela.</string>
+    <string name="pagina_truncada">A página tem muitos vídeos: mostro os primeiros 100 desta página. Para o resto, cola o link da próxima página.</string>
+    <string name="qualidade_lote">Qualidade para todos:</string>
+    <string name="qualidade_melhor">Melhor disponível</string>
+    <string name="qualidade_720">Até 720p</string>
+    <string name="qualidade_480">Até 480p</string>
+    <string name="qualidade_menor">Menor (economiza espaço)</string>
+    <string name="selecionar_todos">Marcar todos</string>
+    <string name="selecionar_nenhum">Desmarcar todos</string>
+    <string name="baixar_todos">Baixar todos (%1$d)</string>
+    <string name="baixar_este">Baixar este</string>
+    <string name="confirmar_lote_titulo">Baixar %1$d vídeo(s)?</string>
+    <string name="confirmar_lote_mensagem">Vou baixar %1$d vídeo(s) desta página, um por um, na qualidade: %2$s.
+
+Ficam guardados na pasta Downloads/Baixador de Vídeos, em segundo plano, com progresso nas notificações e botão de cancelar. Se algum pedir login ou tiver proteção DRM, ele falha e eu continuo nos outros; no fim digo quantos baixaram.
+
+Autorizas baixar e salvar?</string>
+    <string name="fila_preparando">Preparando o vídeo %1$d de %2$d: %3$s</string>
+    <string name="fila_posicao">Vídeo %1$d de %2$d: %3$s</string>
+    <string name="fila_pronta">Pronto! Baixei %1$d de %2$d vídeo(s) para Downloads/Baixador de Vídeos. Falharam %3$d (login, DRM ou site bloqueou).</string>
+    <string name="fila_nenhum">Não consegui baixar nenhum dos %1$d vídeo(s). Podem pedir login, ter proteção DRM ou o site bloqueou.</string>
+    <string name="fila_cancelada">Download cancelado. %1$d de %2$d vídeo(s) já baixados ficaram guardados.</string>
+    <string name="sem_arquivo_item">não achei o arquivo deste vídeo</string>
+    <string name="aviso_titulo">Aviso importante</string>
+    <string name="aviso_texto">O Baixador de Vídeos é apenas uma ferramenta para baixar arquivos a partir de links que você mesmo cola.\n\n• Não somos responsáveis pelo uso que você faz do aplicativo, nem pelos sites, páginas ou vídeos que você baixa.\n• Os direitos autorais de cada vídeo pertencem aos seus donos. Baixe somente conteúdo que você tem autorização para baixar e guardar, e respeite as regras de cada site.\n• Não somos responsáveis por danos, perdas de arquivos ou de dados, bloqueios de conta, cobranças ou qualquer outro prejuízo que possa acontecer pelo uso do aplicativo ou dos arquivos baixados.\n• Vídeos com login, privados ou com proteção DRM podem não baixar.\n\nAo tocar em Aceitar e continuar, você confirma que leu e concorda com este aviso e que a responsabilidade pelo uso é sua.</string>
+    <string name="aceitar_continuar">Aceitar e continuar</string>
+    <string name="aviso_configuracoes">Aviso de responsabilidade</string>
+    <string name="fechar_aviso">Fechar</string>
+    <string name="canal_downloads">Downloads</string>
     <style name="TemaBaixador" parent="android:Theme.Material.NoActionBar">
-        <item name="android:windowBackground">#06231A</item>
-        <item name="android:colorAccent">#2EE6A8</item>
-        <item name="android:statusBarColor">#06231A</item>
-        <item name="android:navigationBarColor">#06231A</item>
+        <item name="android:windowBackground">#0A0E11</item>
+        <item name="android:colorAccent">#35D0A5</item>
+        <item name="android:statusBarColor">#0A0E11</item>
+        <item name="android:navigationBarColor">#0A0E11</item>
+        <item name="android:fontFamily">sans</item>
+    </style>
+    <style name="TemaBaixadorEscuro" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#0A0E11</item>
+        <item name="android:colorAccent">#35D0A5</item>
+        <item name="android:statusBarColor">#0A0E11</item>
+        <item name="android:navigationBarColor">#0A0E11</item>
+        <item name="android:fontFamily">sans</item>
+    </style>
+    <style name="TemaBaixadorClaro" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#E9EFF2</item>
+        <item name="android:colorAccent">#0B7A55</item>
+        <item name="android:statusBarColor">#E9EFF2</item>
+        <item name="android:navigationBarColor">#E9EFF2</item>
+        <item name="android:windowLightStatusBar">true</item>
         <item name="android:fontFamily">sans</item>
     </style>
 </resources>
