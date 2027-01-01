@@ -5,7 +5,7 @@ link. Cole o link de um vídeo ou de uma página com vários vídeos, veja a
 prévia e o nome, escolha a qualidade e baixe para
 `Downloads/Baixador de Vídeos`.
 
-- **Versão atual:** 1.5.0 (versionCode 11)
+- **Versão atual:** 1.5.1
 - **Pacote:** `br.lucas.baixador`
 - **Android:** 10 ou mais novo (minSdk 29, targetSdk 34)
 - **Licença:** GPL-3.0-or-later (veja [LICENSE](LICENSE))
